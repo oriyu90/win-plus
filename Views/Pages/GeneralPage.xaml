@@ -46,7 +46,7 @@
                 <Run x:Name="DeveloperRun" Text="Developer" /><LineBreak />
                 <Run x:Name="LicenseRun" Text="License" />
             </TextBlock>
-            <HyperlinkButton Content="https://studio-rizi.pages.dev/" NavigateUri="https://studio-rizi.pages.dev/" />
+            <HyperlinkButton Content="https://yukiorita.pages.dev/" NavigateUri="https://yukiorita.pages.dev/" />
         </StackPanel>
     </ScrollViewer>
 </Page>

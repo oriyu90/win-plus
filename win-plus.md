@@ -42,7 +42,7 @@
 
 ## サイト更新手順
 
-- `oriyu90/studio-rizi` の `website/projects/win-plus/` を編集し、
+- `oriyu90/yukiorita` の `website/projects/win-plus/` を編集し、
   `projects/manifest.json` + `website/content.js` を更新。
 - `npm run build` (= generate:seo + validate + count-files) と `npm test` を通す。
 - main へ push (Cloudflare Pages が自動デプロイ)。

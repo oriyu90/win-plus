@@ -4,10 +4,10 @@ Windows 10 (1809+) / Windows 11 tray utility: touchpad gesture mapping,
 per-device input rules, custom shortcuts, multi-profile screenshots
 (with QR link detection), and a quick memo popup. x64 + x86. UI in 7 languages.
 
-- Author: Yuki_Orita ([折田悠希](https://studio-rizi.pages.dev/))
+- Author: Yuki_Orita ([折田悠希](https://yukiorita.pages.dev/))
 - License: MIT (see `LICENSE`)
 - Stable release (signed MSIX + portable zips): [GitHub Releases](https://github.com/oriyu90/win-plus/releases)
-- Project page: https://studio-rizi.pages.dev/projects/win-plus/
+- Project page: https://yukiorita.pages.dev/projects/win-plus/
 
 ## Install (users)
 
